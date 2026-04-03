@@ -7,8 +7,13 @@
   "exports": {
     ".": "./src/index.js"
   },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
   "bin": {
-    "stupid-utils-demo": "./bin/demo.js"
+    "stupid-utils-demo": "bin/demo.js"
   },
   "scripts": {
     "demo": "node ./bin/demo.js",
@@ -23,6 +28,17 @@
   ],
   "author": "",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/jg512/stdlib-but-with-api-billing.git"
+  },
+  "homepage": "https://github.com/jg512/stdlib-but-with-api-billing#readme",
+  "bugs": {
+    "url": "https://github.com/jg512/stdlib-but-with-api-billing/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
     "openai": "^6.1.0"
   }
