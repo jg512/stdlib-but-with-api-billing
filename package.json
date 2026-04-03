@@ -1,0 +1,29 @@
+{
+  "name": "stdlib-but-with-api-billing",
+  "version": "0.1.0",
+  "description": "A fake serious utility library that routes trivial operations through the GPT API.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "stupid-utils-demo": "./bin/demo.js"
+  },
+  "scripts": {
+    "demo": "node ./bin/demo.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "openai",
+    "satire",
+    "utilities",
+    "wasteful",
+    "llm"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^6.1.0"
+  }
+}
