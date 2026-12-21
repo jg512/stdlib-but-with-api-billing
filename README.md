@@ -1,5 +1,7 @@
 # stdlib-but-with-api-billing
 
+> ⚠️ **Satire / parody — not intended for production use.** This is a joke project that makes fun of over-engineering. Please do not install it in anything real.
+
 Mission-critical utility functions for teams that believe `Array.prototype.sort()` is too tightly coupled to local compute.
 
 This package replaces fast, deterministic built-ins with premium network latency and per-token pricing.
